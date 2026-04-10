@@ -6,7 +6,6 @@ import {
   User,
   Menu,
   X,
-  Heart,
   ShoppingBag,
   Sun,
   Moon,
@@ -24,7 +23,7 @@ const categories = [
   { name: "cat.off_road", href: "/products?category=Off-Road" },
 ];
 
-import { useTranslation, type Language } from "../../context/I18nContext";
+import { useTranslation } from "../../context/I18nContext";
 
 const Navbar = () => {
   const { cartItems } = useCart();

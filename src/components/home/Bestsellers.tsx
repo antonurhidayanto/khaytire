@@ -3,7 +3,6 @@ import ProductCard from "./ProductCard";
 import { ArrowRight } from "lucide-react";
 
 import { products } from "../../data/products";
-import { useCart } from "../../context/CartContext";
 import { useTranslation } from "../../context/I18nContext";
 
 const Bestsellers = () => {

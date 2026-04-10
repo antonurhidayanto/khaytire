@@ -42,12 +42,7 @@ const TireViewer = () => {
     };
   }, [isUserInteracting, rotY]);
 
-  // Zoom handler
-  const onWheel = useCallback((e: React.WheelEvent) => {
-    // Zoom in/out with clamping
-    const newScale = scale.get() - e.deltaY * 0.001;
-    scale.set(Math.min(Math.max(newScale, 0.8), 1.6));
-  }, [scale]);
+
 
   // Pointer handlers for 360° drag
   const onPointerDown = useCallback((e: React.PointerEvent) => {

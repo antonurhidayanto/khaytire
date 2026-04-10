@@ -9,9 +9,7 @@ import {
   MapPin, 
   CheckCircle2, 
   Clock,
-  ArrowRight,
   ShieldCheck,
-  Phone,
   User,
   ExternalLink,
   Loader2

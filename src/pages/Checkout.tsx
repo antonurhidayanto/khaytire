@@ -22,8 +22,7 @@ import {
   type ShippingDetails, 
   type CourierOption, 
   type PaymentMethod, 
-  type OrderRequest,
-  type OrderItem
+  type OrderRequest
 } from "../types/order";
 import { OrderService } from "../services/orderService";
 import { cn } from "@/lib/utils";

@@ -1,5 +1,3 @@
-import { type Product, type Variant } from "../data/products";
-
 export interface ShippingDetails {
   fullName: string;
   phoneNumber: string;

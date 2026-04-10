@@ -14,7 +14,6 @@ import {
 import Navbar from "../components/layout/Navbar";
 import Footer from "../components/layout/Footer";
 import { OrderService } from "../services/orderService";
-import { type OrderRequest } from "../types/order";
 import { useTranslation } from "../context/I18nContext";
 
 const Orders = () => {
